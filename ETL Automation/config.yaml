@@ -1,0 +1,22 @@
+source_file: "/Users/thavaseelan/Downloads/ETL Automation/data/source_data.csv"
+target_file: "/Users/thavaseelan/Downloads/ETL Automation/data/target_data.xlsx"
+delimiter: "|"
+
+primary_key: "subject_id,study_id"
+mandatory_columns: "subject_id,study_id,visit_date,lab_amount"
+
+date_columns: "visit_date,randomization_date"
+amount_columns: "lab_amount,total_cost"
+
+numeric_threshold: 0.01
+date_tolerance_days: 1
+expected_columns: 10
+
+allowed_values:
+  gender: ["M", "F"]
+  status: ["ACTIVE", "INACTIVE"]
+
+range_rules:
+  age:
+    min: 0
+    max: 120

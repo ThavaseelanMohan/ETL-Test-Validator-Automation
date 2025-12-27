@@ -1,0 +1,13 @@
+TC_ID,Test Case,Status,Details
+TC01,Record Count Validation,PASS,
+TC02,Primary Key Validation - SOURCE,PASS,
+TC02,Primary Key Validation - TARGET,PASS,
+TC03,NULL Check - SOURCE,PASS,
+TC03,NULL Check - TARGET,PASS,
+TC04,Date Tolerance - visit_date,PASS,
+TC04,Date Tolerance - randomization_date,PASS,
+TC05,Amount Threshold - lab_amount,FAIL,
+TC05,Amount Threshold - total_cost,PASS,
+TC06,Allowed Values - gender,FAIL,['X']
+TC06,Allowed Values - status,PASS,
+TC07,Range Validation - age,FAIL,

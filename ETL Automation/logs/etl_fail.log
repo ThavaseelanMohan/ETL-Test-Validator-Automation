@@ -1,0 +1,3 @@
+2025-12-27 12:19:38,003 | ERROR | TC05 | Amount Threshold - lab_amount | FAIL | 
+2025-12-27 12:19:38,005 | ERROR | TC06 | Allowed Values - gender | FAIL | ['X']
+2025-12-27 12:19:38,006 | ERROR | TC07 | Range Validation - age | FAIL | 

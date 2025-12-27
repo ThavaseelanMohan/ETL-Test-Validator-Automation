@@ -1,0 +1,13 @@
+2025-12-27 12:19:37,990 | INFO | TC01 | Record Count Validation | PASS | 
+2025-12-27 12:19:37,992 | INFO | TC02 | Primary Key Validation - SOURCE | PASS | 
+2025-12-27 12:19:37,993 | INFO | TC02 | Primary Key Validation - TARGET | PASS | 
+2025-12-27 12:19:37,994 | INFO | TC03 | NULL Check - SOURCE | PASS | 
+2025-12-27 12:19:37,994 | INFO | TC03 | NULL Check - TARGET | PASS | 
+2025-12-27 12:19:38,000 | INFO | TC04 | Date Tolerance - visit_date | PASS | 
+2025-12-27 12:19:38,002 | INFO | TC04 | Date Tolerance - randomization_date | PASS | 
+2025-12-27 12:19:38,003 | ERROR | TC05 | Amount Threshold - lab_amount | FAIL | 
+2025-12-27 12:19:38,004 | INFO | TC05 | Amount Threshold - total_cost | PASS | 
+2025-12-27 12:19:38,005 | ERROR | TC06 | Allowed Values - gender | FAIL | ['X']
+2025-12-27 12:19:38,005 | INFO | TC06 | Allowed Values - status | PASS | 
+2025-12-27 12:19:38,006 | ERROR | TC07 | Range Validation - age | FAIL | 
+2025-12-27 12:19:38,019 | INFO | ETL VALIDATION COMPLETED SUCCESSFULLY
